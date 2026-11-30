@@ -1,13 +1,3 @@
-"""
-CodeBite Restaurant - Streamlit UI (Isometric 2.5D)
-
-This file ONLY adds a visual layer on top of `Resteraunt_Bill_Generatorr.py`.
-The original script is shipped untouched next to this file. The flow, menu,
-prices, messages and receipt fields below mirror the original program 1:1.
-No new features have been added and none removed.
-
-Run:  streamlit run app.py
-"""
 
 import streamlit as st
 
