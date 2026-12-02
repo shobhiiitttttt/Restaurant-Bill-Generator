@@ -2,9 +2,9 @@
 
 <img src="assets/banner.svg" alt="CodeBite Restaurant" width="100%"/>
 
-# 🍔 CodeBite Restaurant — Bill Generator UI
+# CodeBite Restaurant — Bill Generator UI
 
-**An Isometric 2.5D Streamlit interface for a Python restaurant billing app.**
+**An Isometric 2.5D Streamlit interface Python restaurant billing app.**
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-4D96FF?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF5D8F?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -119,7 +119,7 @@ python Resteraunt_Bill_Generatorr.py
 
 ## 👤 Author
 
-Built by **Harsh** as part of a Python learning journey.
+Built by **Shobhit** as part of a Python learning journey.
 
 ---
 
